@@ -1,0 +1,40 @@
+{"ts":"2026-01-23T13:58:28.894Z","action":"CREATE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","clientRef":"CLI-5861","docType":"ADDRESS_PROOF","status":"VALIDATED"}
+{"ts":"2026-01-23T13:58:28.904Z","action":"STATUS_CHANGE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","from":"RECEIVED","to":"VALIDATED","reason":null}
+{"ts":"2026-01-23T13:58:42.301Z","action":"CONTENT_READ","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T13:59:16.602Z","action":"STATUS_CHANGE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","from":"VALIDATED","to":"REJECTED","reason":"invalid"}
+{"ts":"2026-01-23T13:59:29.940Z","action":"DELETE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","reason":"to be deleted"}
+{"ts":"2026-01-23T13:59:29.954Z","action":"STATUS_CHANGE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","from":"REJECTED","to":"REJECTED","reason":"to be deleted"}
+{"ts":"2026-01-23T13:59:35.547Z","action":"DELETE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","reason":"to be deleted"}
+{"ts":"2026-01-23T13:59:35.562Z","action":"STATUS_CHANGE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","from":"REJECTED","to":"REJECTED","reason":"to be deleted"}
+{"ts":"2026-01-23T14:01:09.630Z","action":"EXPORT_GENERATED","filename":"export-20260123-090109.json","summary":{"date":"2026-01-23","total":1,"byStatus":{"REJECTED":1},"byDocType":{"ADDRESS_PROOF":1}}}
+{"ts":"2026-01-23T14:02:18.627Z","action":"CONTENT_REPLACED","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:02:18.641Z","action":"UPDATE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:02:28.552Z","action":"CONTENT_READ","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:02:43.148Z","action":"CONTENT_REPLACED","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:02:43.162Z","action":"UPDATE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:02:48.213Z","action":"CONTENT_READ","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:05:09.895Z","action":"CONTENT_REPLACED","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:05:09.908Z","action":"UPDATE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:08:46.369Z","action":"CONTENT_REPLACED","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:08:46.387Z","action":"UPDATE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85"}
+{"ts":"2026-01-23T14:09:04.011Z","action":"DELETE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","reason":"to be deleted"}
+{"ts":"2026-01-23T14:09:04.023Z","action":"STATUS_CHANGE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","from":"REJECTED","to":"REJECTED","reason":"to be deleted"}
+{"ts":"2026-01-23T14:24:32.060Z","action":"DELETE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","reason":"to be deleted"}
+{"ts":"2026-01-23T14:24:32.077Z","action":"STATUS_CHANGE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","from":"REJECTED","to":"REJECTED","reason":"to be deleted"}
+{"ts":"2026-01-23T14:24:55.881Z","action":"CREATE","docId":"1f3f3b2e-ffb5-47b9-8bf3-9920ef8c8be7","clientRef":"CLI-7924","docType":"SIGNED_FORM","status":"VALIDATED"}
+{"ts":"2026-01-23T14:24:55.888Z","action":"STATUS_CHANGE","docId":"1f3f3b2e-ffb5-47b9-8bf3-9920ef8c8be7","from":"RECEIVED","to":"VALIDATED","reason":null}
+{"ts":"2026-02-08T23:27:21.638Z","action":"PHYSICAL_DELETE","docId":"6bd66d85-4d2c-4192-a28f-d6c01f412f85","reason":"sjlkfj","previousStatus":"REJECTED"}
+{"ts":"2026-02-08T23:28:24.987Z","action":"CREATE","docId":"a269dfd3-0223-4947-b9db-9eb3f5ba33f0","clientRef":"CLI-7269","docType":"ADDRESS_PROOF","status":"VALIDATED"}
+{"ts":"2026-02-08T23:28:24.993Z","action":"STATUS_CHANGE","docId":"a269dfd3-0223-4947-b9db-9eb3f5ba33f0","from":"RECEIVED","to":"VALIDATED","reason":null}
+{"ts":"2026-02-08T23:30:27.982Z","action":"STATUS_CHANGE","docId":"1f3f3b2e-ffb5-47b9-8bf3-9920ef8c8be7","from":"VALIDATED","to":"REJECTED","reason":"fjf"}
+{"ts":"2026-02-08T23:30:37.242Z","action":"PHYSICAL_DELETE","docId":"1f3f3b2e-ffb5-47b9-8bf3-9920ef8c8be7","reason":"jfjy","previousStatus":"REJECTED"}
+{"ts":"2026-02-08T23:30:52.843Z","action":"STATUS_CHANGE","docId":"a269dfd3-0223-4947-b9db-9eb3f5ba33f0","from":"VALIDATED","to":"REJECTED","reason":"ugik"}
+{"ts":"2026-02-08T23:31:04.803Z","action":"PHYSICAL_DELETE","docId":"a269dfd3-0223-4947-b9db-9eb3f5ba33f0","reason":"kvk","previousStatus":"REJECTED"}
+{"ts":"2026-02-08T23:31:54.003Z","action":"CREATE","docId":"ebfefb68-13fc-4f6b-963b-639780ac4fa7","clientRef":"CLI-7202","docType":"BANK_STATEMENT","status":"VALIDATED"}
+{"ts":"2026-02-08T23:31:54.005Z","action":"STATUS_CHANGE","docId":"ebfefb68-13fc-4f6b-963b-639780ac4fa7","from":"RECEIVED","to":"VALIDATED","reason":null}
+{"ts":"2026-02-08T23:33:51.623Z","action":"STATUS_CHANGE","docId":"ebfefb68-13fc-4f6b-963b-639780ac4fa7","from":"VALIDATED","to":"REJECTED","reason":"hjhj"}
+{"ts":"2026-02-08T23:36:40.275Z","action":"PHYSICAL_DELETE","docId":"ebfefb68-13fc-4f6b-963b-639780ac4fa7","reason":"uyfuyf","previousStatus":"REJECTED"}
+{"ts":"2026-02-09T02:47:49.377Z","action":"CREATE","docId":"ce44a3f9-8237-4d48-8fbe-8da3196b853e","clientRef":"CLI-6431","docType":"ADDRESS_PROOF","status":"VALIDATED"}
+{"ts":"2026-02-09T02:47:49.385Z","action":"STATUS_CHANGE","docId":"ce44a3f9-8237-4d48-8fbe-8da3196b853e","from":"RECEIVED","to":"VALIDATED","reason":null}
+{"ts":"2026-02-09T02:47:57.131Z","action":"LOGICAL_DELETE","docId":"ce44a3f9-8237-4d48-8fbe-8da3196b853e","reason":"saf"}
+{"ts":"2026-02-09T02:48:04.837Z","action":"LOGICAL_DELETE","docId":"ce44a3f9-8237-4d48-8fbe-8da3196b853e","reason":"aff"}

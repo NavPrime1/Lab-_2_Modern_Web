@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ce44a3f9-8237-4d48-8fbe-8da3196b853e",
+    "clientRef": "CLI-6431",
+    "docType": "ADDRESS_PROOF",
+    "filename": "sfsk.txt",
+    "contentType": "text/plain",
+    "sizeBytes": 5,
+    "checksum": "7b0d54b34e2e576a1fd60f61621b91ba1fe86eda171af62c843287b25674d0ac",
+    "status": "REJECTED",
+    "reason": "aff",
+    "createdAt": "2026-02-09T02:47:49.337Z",
+    "updatedAt": "2026-02-09T02:48:04.809Z"
+  }
+]
